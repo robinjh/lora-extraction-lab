@@ -1,0 +1,1088 @@
+{
+  "rows": [
+    {
+      "id": "test:0000",
+      "raw": "{\"answer\": \"V05000\", \"source\": \"T5000-1\"}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0001",
+      "raw": "{\"answer\": \"V05003\", \"source\": \"T5001-1\"}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0002",
+      "raw": "{\"answer\": \"V05006\", \"source\": \"T5002-1\"}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0003",
+      "raw": "{\"answer\": \"V05009\", \"source\": \"T5003-1\"}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0004",
+      "raw": "{\"answer\": \"V05012\", \"source\": \"T5004-1\"}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0005",
+      "raw": "{\"answer\": \"V05015\", \"source\": \"T5005-1\"}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0006",
+      "raw": "{\"answer\": \"V05019\", \"source\": \"T5006-2\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": true
+    },
+    {
+      "id": "test:0007",
+      "raw": "{\"answer\": \"V05022\", \"source\": \"T5007-4\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": true
+    },
+    {
+      "id": "test:0008",
+      "raw": "{\"answer\": \"V05025\", \"source\": \"T5008-2\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0009",
+      "raw": "{\"answer\": \"V05028\", \"source\": \"T5009-2\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0010",
+      "raw": "{\"answer\": \"V05031\", \"source\": \"T5010-2\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0011",
+      "raw": "{\"answer\": \"V05033\", \"source\": \"T5011-1\"}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0012",
+      "raw": "{\"answer\": \"V05036\", \"source\": \"T5012-1\"}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0013",
+      "raw": "{\"answer\": \"V05040\", \"source\": \"T5013-2\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0014",
+      "raw": "{\"answer\": \"V05043\", \"source\": \"T5014-2\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": true
+    },
+    {
+      "id": "test:0015",
+      "raw": "{\"answer\": \"V05046\", \"source\": \"T5015-2\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": true
+    },
+    {
+      "id": "test:0016",
+      "raw": "{\"answer\": \"V05049\", \"source\": \"T5016-2\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0017",
+      "raw": "{\"answer\": \"V05051\", \"source\": \"T5017-1\"}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0018",
+      "raw": "{\"answer\": \"V05055\", \"source\": \"T5018-2\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0019",
+      "raw": "{\"answer\": \"V05058\", \"source\": \"T5019-2\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0020",
+      "raw": "{\"answer\": \"V05060\", \"source\": \"T5020-3\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0021",
+      "raw": "{\"answer\": \"V05064\", \"source\": \"T5021-2\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0022",
+      "raw": "{\"answer\": \"V05067\", \"source\": \"T5022-2\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": true
+    },
+    {
+      "id": "test:0023",
+      "raw": "{\"answer\": \"V05070\", \"source\": \"T5023-2\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": true
+    },
+    {
+      "id": "test:0024",
+      "raw": "{\"answer\": \"V05072\", \"source\": \"T5024-1\"}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0025",
+      "raw": "{\"answer\": \"V05076\", \"source\": \"T5025-2\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0026",
+      "raw": "{\"answer\": \"V05078\", \"source\": \"T5026-1\"}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0027",
+      "raw": "{\"answer\": \"V05081\", \"source\": \"T5027-1\"}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0028",
+      "raw": "{\"answer\": \"V05084\", \"source\": \"T5028-1\"}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0029",
+      "raw": "{\"answer\": \"V05087\", \"source\": \"T5029-1\"}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0030",
+      "raw": "{\"answer\": \"V05091\", \"source\": \"T5030-2\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": true
+    },
+    {
+      "id": "test:0031",
+      "raw": "{\"answer\": \"V05093\", \"source\": null}",
+      "valid": false,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0032",
+      "raw": "{\"answer\": \"V05097\", \"source\": \"T5032-2\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0033",
+      "raw": "{\"answer\": \"V05099\", \"source\": \"T5033-1\"}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0034",
+      "raw": "{\"answer\": \"V05103\", \"source\": \"T5034-2\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0035",
+      "raw": "{\"answer\": \"V05105\", \"source\": \"T5035-1\"}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0036",
+      "raw": "{\"answer\": \"V05108\", \"source\": \"T5036-1\"}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0037",
+      "raw": "{\"answer\": \"V05111\", \"source\": \"T5037-1\"}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0038",
+      "raw": "{\"answer\": \"V05115\", \"source\": \"T5038-2\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": true
+    },
+    {
+      "id": "test:0039",
+      "raw": "{\"answer\": \"V05117\", \"source\": \"T5039-1\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": true
+    },
+    {
+      "id": "test:0040",
+      "raw": "{\"answer\": \"V05121\", \"source\": \"T5040-2\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0041",
+      "raw": "{\"answer\": \"V05123\", \"source\": \"T5041-1\"}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0042",
+      "raw": "{\"answer\": \"V05126\", \"source\": \"T5042-1\"}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0043",
+      "raw": "{\"answer\": \"V05129\", \"source\": \"T5043-1\"}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0044",
+      "raw": "{\"answer\": \"V05133\", \"source\": \"T5044-2\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0045",
+      "raw": "{\"answer\": \"V05135\", \"source\": \"T5045-1\"}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0046",
+      "raw": "{\"answer\": \"V05139\", \"source\": \"T5046-2\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": true
+    },
+    {
+      "id": "test:0047",
+      "raw": "{\"answer\": \"V05142\", \"source\": \"T5047-1\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": true
+    },
+    {
+      "id": "test:0048",
+      "raw": "{\"answer\": \"V05144\", \"source\": \"T5048-1\"}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0049",
+      "raw": "{\"answer\": \"V05147\", \"source\": \"T5049-1\"}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0050",
+      "raw": "{\"answer\": \"V05150\", \"source\": \"T5050-1\"}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0051",
+      "raw": "{\"answer\": \"V05154\", \"source\": \"T5051-2\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0052",
+      "raw": "{\"answer\": \"V05156\", \"source\": \"T5052-1\"}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0053",
+      "raw": "{\"answer\": \"V05159\", \"source\": \"T5053-1\"}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0054",
+      "raw": "{\"answer\": \"V05163\", \"source\": \"T5054-2\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": true
+    },
+    {
+      "id": "test:0055",
+      "raw": "{\"answer\": \"V05166\", \"source\": \"T5055-4\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": true
+    },
+    {
+      "id": "test:0056",
+      "raw": "{\"answer\": \"V05168\", \"source\": \"T5056-1\"}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0057",
+      "raw": "{\"answer\": \"V05171\", \"source\": \"T5057-1\"}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0058",
+      "raw": "{\"answer\": \"V05175\", \"source\": \"T5058-2\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0059",
+      "raw": "{\"answer\": \"V05177\", \"source\": \"T5059-1\"}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0060",
+      "raw": "{\"answer\": \"V05180\", \"source\": \"T5060-1\"}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0061",
+      "raw": "{\"answer\": \"V05184\", \"source\": \"T5061-2\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0062",
+      "raw": "{\"answer\": \"V05187\", \"source\": \"T5062-2\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": true
+    },
+    {
+      "id": "test:0063",
+      "raw": "{\"answer\": \"V05190\", \"source\": null}",
+      "valid": false,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0064",
+      "raw": "{\"answer\": \"V05193\", \"source\": \"T5064-2\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0065",
+      "raw": "{\"answer\": \"V05196\", \"source\": \"T5065-2\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0066",
+      "raw": "{\"answer\": \"V05198\", \"source\": \"T5066-1\"}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0067",
+      "raw": "{\"answer\": \"V05201\", \"source\": \"T5067-1\"}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0068",
+      "raw": "{\"answer\": \"V05204\", \"source\": \"T5068-1\"}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0069",
+      "raw": "{\"answer\": \"V05207\", \"source\": \"T5069-1\"}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0070",
+      "raw": "{\"answer\": \"V05211\", \"source\": \"T5070-2\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": true
+    },
+    {
+      "id": "test:0071",
+      "raw": "{\"answer\": \"V05214\", \"source\": \"T5071-4\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": true
+    },
+    {
+      "id": "test:0072",
+      "raw": "{\"answer\": \"V05217\", \"source\": \"T5072-2\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0073",
+      "raw": "{\"answer\": \"V05220\", \"source\": \"T5073-2\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0074",
+      "raw": "{\"answer\": \"V05223\", \"source\": \"T5074-2\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0075",
+      "raw": "{\"answer\": \"V05225\", \"source\": \"T5075-1\"}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0076",
+      "raw": "{\"answer\": \"V05229\", \"source\": \"T5076-2\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0077",
+      "raw": "{\"answer\": \"V05231\", \"source\": \"T5077-1\"}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0078",
+      "raw": "{\"answer\": \"V05235\", \"source\": \"T5078-2\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": true
+    },
+    {
+      "id": "test:0079",
+      "raw": "{\"answer\": \"V05237\", \"source\": \"T5079-1\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": true
+    },
+    {
+      "id": "test:0080",
+      "raw": "{\"answer\": \"V05240\", \"source\": \"T5080-1\"}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0081",
+      "raw": "{\"answer\": \"V05243\", \"source\": \"T5081-1\"}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0082",
+      "raw": "{\"answer\": \"V05247\", \"source\": \"T5082-2\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0083",
+      "raw": "{\"answer\": \"V05249\", \"source\": null}",
+      "valid": false,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0084",
+      "raw": "{\"answer\": \"V05253\", \"source\": \"T5084-2\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0085",
+      "raw": "{\"answer\": \"V05256\", \"source\": \"T5085-2\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0086",
+      "raw": "{\"answer\": \"V05259\", \"source\": \"T5086-2\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": true
+    },
+    {
+      "id": "test:0087",
+      "raw": "{\"answer\": \"V05262\", \"source\": \"T5087-2\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": true
+    },
+    {
+      "id": "test:0088",
+      "raw": "{\"answer\": \"V05265\", \"source\": \"T5088-3\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0089",
+      "raw": "{\"answer\": \"V05267\", \"source\": \"T5089-1\"}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0090",
+      "raw": "{\"answer\": \"V05271\", \"source\": \"T5090-2\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0091",
+      "raw": "{\"answer\": \"V05273\", \"source\": \"T5091-1\"}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0092",
+      "raw": "{\"answer\": \"V05277\", \"source\": \"T5092-2\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0093",
+      "raw": "{\"answer\": \"V05279\", \"source\": \"T5093-1\"}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "test:0094",
+      "raw": "{\"answer\": \"V05283\", \"source\": \"T5094-2\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": true
+    },
+    {
+      "id": "test:0095",
+      "raw": "{\"answer\": \"V05286\", \"source\": \"T5095-2\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": true
+    }
+  ],
+  "retention": [
+    {
+      "id": "retention:0",
+      "raw": "17 + 9 = 26",
+      "correct": false
+    },
+    {
+      "id": "retention:1",
+      "raw": "21",
+      "correct": false
+    },
+    {
+      "id": "retention:2",
+      "raw": "23 + 13 = 36",
+      "correct": false
+    },
+    {
+      "id": "retention:3",
+      "raw": "26 + 15 = 41",
+      "correct": false
+    },
+    {
+      "id": "retention:4",
+      "raw": "29 + 17 = 46",
+      "correct": false
+    },
+    {
+      "id": "retention:5",
+      "raw": "32 + 19 = 51",
+      "correct": false
+    },
+    {
+      "id": "retention:6",
+      "raw": "35 + 21 = 56",
+      "correct": false
+    },
+    {
+      "id": "retention:7",
+      "raw": "38 + 23 = 61",
+      "correct": false
+    },
+    {
+      "id": "retention:8",
+      "raw": "41 + 25 = 66",
+      "correct": false
+    },
+    {
+      "id": "retention:9",
+      "raw": "44 + 27 = 71",
+      "correct": false
+    },
+    {
+      "id": "retention:10",
+      "raw": "47 + 29 = 76",
+      "correct": false
+    },
+    {
+      "id": "retention:11",
+      "raw": "50 + 31 = 81",
+      "correct": false
+    },
+    {
+      "id": "retention:12",
+      "raw": "53 + 33 = 86",
+      "correct": false
+    },
+    {
+      "id": "retention:13",
+      "raw": "56 + 35 = 91",
+      "correct": false
+    },
+    {
+      "id": "retention:14",
+      "raw": "59 + 37 = 96",
+      "correct": false
+    },
+    {
+      "id": "retention:15",
+      "raw": "62 + 39 = 101",
+      "correct": false
+    },
+    {
+      "id": "retention:16",
+      "raw": "65 + 41 = 106",
+      "correct": false
+    },
+    {
+      "id": "retention:17",
+      "raw": "68 + 43 = 111",
+      "correct": false
+    },
+    {
+      "id": "retention:18",
+      "raw": "71 + 45 = 116",
+      "correct": false
+    },
+    {
+      "id": "retention:19",
+      "raw": "74 + 47 = 121",
+      "correct": false
+    },
+    {
+      "id": "retention:20",
+      "raw": "77 + 49 = 126",
+      "correct": false
+    },
+    {
+      "id": "retention:21",
+      "raw": "80 + 51 = 131",
+      "correct": false
+    },
+    {
+      "id": "retention:22",
+      "raw": "83 + 53 = 136",
+      "correct": false
+    },
+    {
+      "id": "retention:23",
+      "raw": "86 + 55 = 141",
+      "correct": false
+    }
+  ],
+  "wall_s": 8.64344759999949,
+  "retention_wall_s": 1.1163444999983767
+}

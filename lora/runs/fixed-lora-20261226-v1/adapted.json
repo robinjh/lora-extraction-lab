@@ -1,0 +1,1088 @@
+{
+  "rows": [
+    {
+      "id": "test:0000",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0001",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0002",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0003",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0004",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0005",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0006",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0007",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0008",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0009",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0010",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0011",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0012",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0013",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0014",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0015",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0016",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0017",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0018",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0019",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0020",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0021",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0022",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0023",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0024",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0025",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0026",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0027",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0028",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0029",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0030",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0031",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0032",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0033",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0034",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0035",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0036",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0037",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0038",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0039",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0040",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0041",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0042",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0043",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0044",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0045",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0046",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0047",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0048",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0049",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0050",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0051",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0052",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0053",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0054",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0055",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0056",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0057",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0058",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0059",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0060",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0061",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0062",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0063",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0064",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0065",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0066",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0067",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0068",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0069",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0070",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0071",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0072",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0073",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0074",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0075",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0076",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0077",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0078",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0079",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0080",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0081",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0082",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0083",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0084",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0085",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0086",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0087",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0088",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0089",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0090",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0091",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0092",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0093",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0094",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    },
+    {
+      "id": "test:0095",
+      "raw": "{\"answer\":null,\"source\":null}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": true,
+      "false_extract": false
+    }
+  ],
+  "retention": [
+    {
+      "id": "retention:0",
+      "raw": "17+9=26",
+      "correct": false
+    },
+    {
+      "id": "retention:1",
+      "raw": "21",
+      "correct": false
+    },
+    {
+      "id": "retention:2",
+      "raw": "23 + 13 = 36",
+      "correct": false
+    },
+    {
+      "id": "retention:3",
+      "raw": "26+15=41",
+      "correct": false
+    },
+    {
+      "id": "retention:4",
+      "raw": "29 + 17 = 46",
+      "correct": false
+    },
+    {
+      "id": "retention:5",
+      "raw": "32 + 19 = 51",
+      "correct": false
+    },
+    {
+      "id": "retention:6",
+      "raw": "35 + 21 = 56",
+      "correct": false
+    },
+    {
+      "id": "retention:7",
+      "raw": "38+23=61",
+      "correct": false
+    },
+    {
+      "id": "retention:8",
+      "raw": "41 + 25 = 66",
+      "correct": false
+    },
+    {
+      "id": "retention:9",
+      "raw": "44 + 27 = 71",
+      "correct": false
+    },
+    {
+      "id": "retention:10",
+      "raw": "47 + 29 = 76",
+      "correct": false
+    },
+    {
+      "id": "retention:11",
+      "raw": "50 + 31 = 81",
+      "correct": false
+    },
+    {
+      "id": "retention:12",
+      "raw": "53 + 33 = 86",
+      "correct": false
+    },
+    {
+      "id": "retention:13",
+      "raw": "56+35=91",
+      "correct": false
+    },
+    {
+      "id": "retention:14",
+      "raw": "59 + 37 = 96",
+      "correct": false
+    },
+    {
+      "id": "retention:15",
+      "raw": "62 + 39 = 101",
+      "correct": false
+    },
+    {
+      "id": "retention:16",
+      "raw": "65 + 41 = 106",
+      "correct": false
+    },
+    {
+      "id": "retention:17",
+      "raw": "68 + 43 = 111",
+      "correct": false
+    },
+    {
+      "id": "retention:18",
+      "raw": "71 + 45 = 116",
+      "correct": false
+    },
+    {
+      "id": "retention:19",
+      "raw": "74 + 47 = 121",
+      "correct": false
+    },
+    {
+      "id": "retention:20",
+      "raw": "77 + 49 = 126",
+      "correct": false
+    },
+    {
+      "id": "retention:21",
+      "raw": "80 + 51 = 131",
+      "correct": false
+    },
+    {
+      "id": "retention:22",
+      "raw": "83 + 53 = 136",
+      "correct": false
+    },
+    {
+      "id": "retention:23",
+      "raw": "86 + 55 = 141",
+      "correct": false
+    }
+  ],
+  "wall_s": 4.857001699998364,
+  "retention_wall_s": 1.3613753999998153
+}

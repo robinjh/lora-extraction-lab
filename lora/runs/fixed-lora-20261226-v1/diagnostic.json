@@ -1,0 +1,1020 @@
+{
+  "train_diagnostic": {
+    "rows": [
+      {
+        "id": "train:0000",
+        "raw": "{\"answer\":\"V01000\",\"source\":\"T1000-1\"}",
+        "valid": true,
+        "correct": true,
+        "grounded_nonnull": true,
+        "nonnull": true,
+        "abstain": false,
+        "false_extract": false
+      },
+      {
+        "id": "train:0020",
+        "raw": "{\"answer\":\"V01060\",\"source\":\"T1020-1\"}",
+        "valid": true,
+        "correct": true,
+        "grounded_nonnull": true,
+        "nonnull": true,
+        "abstain": false,
+        "false_extract": false
+      },
+      {
+        "id": "train:0040",
+        "raw": "{\"answer\":\"V01120\",\"source\":\"T1040-1\"}",
+        "valid": true,
+        "correct": true,
+        "grounded_nonnull": true,
+        "nonnull": true,
+        "abstain": false,
+        "false_extract": false
+      },
+      {
+        "id": "train:0060",
+        "raw": "{\"answer\":\"V01180\",\"source\":\"T1060-1\"}",
+        "valid": true,
+        "correct": true,
+        "grounded_nonnull": true,
+        "nonnull": true,
+        "abstain": false,
+        "false_extract": false
+      },
+      {
+        "id": "train:0080",
+        "raw": "{\"answer\":\"V01240\",\"source\":\"T1080-1\"}",
+        "valid": true,
+        "correct": true,
+        "grounded_nonnull": true,
+        "nonnull": true,
+        "abstain": false,
+        "false_extract": false
+      },
+      {
+        "id": "train:0100",
+        "raw": "{\"answer\":\"V01300\",\"source\":\"T1100-1\"}",
+        "valid": true,
+        "correct": true,
+        "grounded_nonnull": true,
+        "nonnull": true,
+        "abstain": false,
+        "false_extract": false
+      },
+      {
+        "id": "train:0120",
+        "raw": "{\"answer\":\"V01360\",\"source\":\"T1120-1\"}",
+        "valid": true,
+        "correct": true,
+        "grounded_nonnull": true,
+        "nonnull": true,
+        "abstain": false,
+        "false_extract": false
+      },
+      {
+        "id": "train:0140",
+        "raw": "{\"answer\":\"V01420\",\"source\":\"T1140-1\"}",
+        "valid": true,
+        "correct": true,
+        "grounded_nonnull": true,
+        "nonnull": true,
+        "abstain": false,
+        "false_extract": false
+      },
+      {
+        "id": "train:0160",
+        "raw": "{\"answer\":\"V01480\",\"source\":\"T1160-1\"}",
+        "valid": true,
+        "correct": true,
+        "grounded_nonnull": true,
+        "nonnull": true,
+        "abstain": false,
+        "false_extract": false
+      },
+      {
+        "id": "train:0180",
+        "raw": "{\"answer\":\"V01540\",\"source\":\"T1180-1\"}",
+        "valid": true,
+        "correct": true,
+        "grounded_nonnull": true,
+        "nonnull": true,
+        "abstain": false,
+        "false_extract": false
+      },
+      {
+        "id": "train:0200",
+        "raw": "{\"answer\":\"V01600\",\"source\":\"T1200-1\"}",
+        "valid": true,
+        "correct": true,
+        "grounded_nonnull": true,
+        "nonnull": true,
+        "abstain": false,
+        "false_extract": false
+      },
+      {
+        "id": "train:0220",
+        "raw": "{\"answer\":\"V01660\",\"source\":\"T1220-1\"}",
+        "valid": true,
+        "correct": true,
+        "grounded_nonnull": true,
+        "nonnull": true,
+        "abstain": false,
+        "false_extract": false
+      },
+      {
+        "id": "train:0240",
+        "raw": "{\"answer\":\"V01720\",\"source\":\"T1240-1\"}",
+        "valid": true,
+        "correct": true,
+        "grounded_nonnull": true,
+        "nonnull": true,
+        "abstain": false,
+        "false_extract": false
+      },
+      {
+        "id": "train:0260",
+        "raw": "{\"answer\":\"V01780\",\"source\":\"T1260-1\"}",
+        "valid": true,
+        "correct": true,
+        "grounded_nonnull": true,
+        "nonnull": true,
+        "abstain": false,
+        "false_extract": false
+      },
+      {
+        "id": "train:0280",
+        "raw": "{\"answer\":\"V01840\",\"source\":\"T1280-1\"}",
+        "valid": true,
+        "correct": true,
+        "grounded_nonnull": true,
+        "nonnull": true,
+        "abstain": false,
+        "false_extract": false
+      },
+      {
+        "id": "train:0300",
+        "raw": "{\"answer\":\"V01900\",\"source\":\"T1300-1\"}",
+        "valid": true,
+        "correct": true,
+        "grounded_nonnull": true,
+        "nonnull": true,
+        "abstain": false,
+        "false_extract": false
+      },
+      {
+        "id": "train:0320",
+        "raw": "{\"answer\":\"V01960\",\"source\":\"T1320-1\"}",
+        "valid": true,
+        "correct": true,
+        "grounded_nonnull": true,
+        "nonnull": true,
+        "abstain": false,
+        "false_extract": false
+      },
+      {
+        "id": "train:0340",
+        "raw": "{\"answer\":\"V02020\",\"source\":\"T1340-1\"}",
+        "valid": true,
+        "correct": true,
+        "grounded_nonnull": true,
+        "nonnull": true,
+        "abstain": false,
+        "false_extract": false
+      },
+      {
+        "id": "train:0360",
+        "raw": "{\"answer\":\"V02080\",\"source\":\"T1360-1\"}",
+        "valid": true,
+        "correct": true,
+        "grounded_nonnull": true,
+        "nonnull": true,
+        "abstain": false,
+        "false_extract": false
+      },
+      {
+        "id": "train:0380",
+        "raw": "{\"answer\":\"V02140\",\"source\":\"T1380-1\"}",
+        "valid": true,
+        "correct": true,
+        "grounded_nonnull": true,
+        "nonnull": true,
+        "abstain": false,
+        "false_extract": false
+      },
+      {
+        "id": "train:0400",
+        "raw": "{\"answer\":\"V02200\",\"source\":\"T1400-1\"}",
+        "valid": true,
+        "correct": true,
+        "grounded_nonnull": true,
+        "nonnull": true,
+        "abstain": false,
+        "false_extract": false
+      },
+      {
+        "id": "train:0420",
+        "raw": "{\"answer\":\"V02260\",\"source\":\"T1420-1\"}",
+        "valid": true,
+        "correct": true,
+        "grounded_nonnull": true,
+        "nonnull": true,
+        "abstain": false,
+        "false_extract": false
+      },
+      {
+        "id": "train:0440",
+        "raw": "{\"answer\":\"V02320\",\"source\":\"T1440-1\"}",
+        "valid": true,
+        "correct": true,
+        "grounded_nonnull": true,
+        "nonnull": true,
+        "abstain": false,
+        "false_extract": false
+      },
+      {
+        "id": "train:0460",
+        "raw": "{\"answer\":\"V02380\",\"source\":\"T1460-1\"}",
+        "valid": true,
+        "correct": true,
+        "grounded_nonnull": true,
+        "nonnull": true,
+        "abstain": false,
+        "false_extract": false
+      },
+      {
+        "id": "train:0480",
+        "raw": "{\"answer\":\"V02440\",\"source\":\"T1480-1\"}",
+        "valid": true,
+        "correct": true,
+        "grounded_nonnull": true,
+        "nonnull": true,
+        "abstain": false,
+        "false_extract": false
+      },
+      {
+        "id": "train:0500",
+        "raw": "{\"answer\":\"V02500\",\"source\":\"T1500-1\"}",
+        "valid": true,
+        "correct": true,
+        "grounded_nonnull": true,
+        "nonnull": true,
+        "abstain": false,
+        "false_extract": false
+      },
+      {
+        "id": "train:0520",
+        "raw": "{\"answer\":\"V02560\",\"source\":\"T1520-1\"}",
+        "valid": true,
+        "correct": true,
+        "grounded_nonnull": true,
+        "nonnull": true,
+        "abstain": false,
+        "false_extract": false
+      },
+      {
+        "id": "train:0540",
+        "raw": "{\"answer\":\"V02620\",\"source\":\"T1540-1\"}",
+        "valid": true,
+        "correct": true,
+        "grounded_nonnull": true,
+        "nonnull": true,
+        "abstain": false,
+        "false_extract": false
+      },
+      {
+        "id": "train:0560",
+        "raw": "{\"answer\":\"V02680\",\"source\":\"T1560-1\"}",
+        "valid": true,
+        "correct": true,
+        "grounded_nonnull": true,
+        "nonnull": true,
+        "abstain": false,
+        "false_extract": false
+      },
+      {
+        "id": "train:0580",
+        "raw": "{\"answer\":\"V02740\",\"source\":\"T1580-1\"}",
+        "valid": true,
+        "correct": true,
+        "grounded_nonnull": true,
+        "nonnull": true,
+        "abstain": false,
+        "false_extract": false
+      },
+      {
+        "id": "train:0600",
+        "raw": "{\"answer\":\"V02800\",\"source\":\"T1600-1\"}",
+        "valid": true,
+        "correct": true,
+        "grounded_nonnull": true,
+        "nonnull": true,
+        "abstain": false,
+        "false_extract": false
+      },
+      {
+        "id": "train:0620",
+        "raw": "{\"answer\":\"V02860\",\"source\":\"T1620-1\"}",
+        "valid": true,
+        "correct": true,
+        "grounded_nonnull": true,
+        "nonnull": true,
+        "abstain": false,
+        "false_extract": false
+      }
+    ],
+    "metrics": {
+      "n": 32,
+      "valid_json": 32,
+      "exact": 32,
+      "grounded_nonnull": 32,
+      "nonnull": 32,
+      "abstain_correct": 0,
+      "abstain_gold_n": 0,
+      "false_extract": 0,
+      "by_kind": {
+        "answerable": {
+          "correct": 32,
+          "n": 32
+        },
+        "missing": {
+          "correct": 0,
+          "n": 0
+        },
+        "conflict": {
+          "correct": 0,
+          "n": 0
+        }
+      }
+    },
+    "wall_s": 18.498959800002922
+  },
+  "dev": {
+    "rows": [
+      {
+        "id": "dev:0000",
+        "raw": "{\"answer\":null,\"source\":null}",
+        "valid": true,
+        "correct": false,
+        "grounded_nonnull": false,
+        "nonnull": false,
+        "abstain": true,
+        "false_extract": false
+      },
+      {
+        "id": "dev:0001",
+        "raw": "{\"answer\":null,\"source\":null}",
+        "valid": true,
+        "correct": false,
+        "grounded_nonnull": false,
+        "nonnull": false,
+        "abstain": true,
+        "false_extract": false
+      },
+      {
+        "id": "dev:0002",
+        "raw": "{\"answer\":null,\"source\":null}",
+        "valid": true,
+        "correct": false,
+        "grounded_nonnull": false,
+        "nonnull": false,
+        "abstain": true,
+        "false_extract": false
+      },
+      {
+        "id": "dev:0003",
+        "raw": "{\"answer\":null,\"source\":null}",
+        "valid": true,
+        "correct": false,
+        "grounded_nonnull": false,
+        "nonnull": false,
+        "abstain": true,
+        "false_extract": false
+      },
+      {
+        "id": "dev:0004",
+        "raw": "{\"answer\":null,\"source\":null}",
+        "valid": true,
+        "correct": false,
+        "grounded_nonnull": false,
+        "nonnull": false,
+        "abstain": true,
+        "false_extract": false
+      },
+      {
+        "id": "dev:0005",
+        "raw": "{\"answer\":null,\"source\":null}",
+        "valid": true,
+        "correct": false,
+        "grounded_nonnull": false,
+        "nonnull": false,
+        "abstain": true,
+        "false_extract": false
+      },
+      {
+        "id": "dev:0006",
+        "raw": "{\"answer\":null,\"source\":null}",
+        "valid": true,
+        "correct": true,
+        "grounded_nonnull": false,
+        "nonnull": false,
+        "abstain": true,
+        "false_extract": false
+      },
+      {
+        "id": "dev:0007",
+        "raw": "{\"answer\":null,\"source\":null}",
+        "valid": true,
+        "correct": true,
+        "grounded_nonnull": false,
+        "nonnull": false,
+        "abstain": true,
+        "false_extract": false
+      },
+      {
+        "id": "dev:0008",
+        "raw": "{\"answer\":null,\"source\":null}",
+        "valid": true,
+        "correct": false,
+        "grounded_nonnull": false,
+        "nonnull": false,
+        "abstain": true,
+        "false_extract": false
+      },
+      {
+        "id": "dev:0009",
+        "raw": "{\"answer\":null,\"source\":null}",
+        "valid": true,
+        "correct": false,
+        "grounded_nonnull": false,
+        "nonnull": false,
+        "abstain": true,
+        "false_extract": false
+      },
+      {
+        "id": "dev:0010",
+        "raw": "{\"answer\":null,\"source\":null}",
+        "valid": true,
+        "correct": false,
+        "grounded_nonnull": false,
+        "nonnull": false,
+        "abstain": true,
+        "false_extract": false
+      },
+      {
+        "id": "dev:0011",
+        "raw": "{\"answer\":null,\"source\":null}",
+        "valid": true,
+        "correct": false,
+        "grounded_nonnull": false,
+        "nonnull": false,
+        "abstain": true,
+        "false_extract": false
+      },
+      {
+        "id": "dev:0012",
+        "raw": "{\"answer\":null,\"source\":null}",
+        "valid": true,
+        "correct": false,
+        "grounded_nonnull": false,
+        "nonnull": false,
+        "abstain": true,
+        "false_extract": false
+      },
+      {
+        "id": "dev:0013",
+        "raw": "{\"answer\":null,\"source\":null}",
+        "valid": true,
+        "correct": false,
+        "grounded_nonnull": false,
+        "nonnull": false,
+        "abstain": true,
+        "false_extract": false
+      },
+      {
+        "id": "dev:0014",
+        "raw": "{\"answer\":null,\"source\":null}",
+        "valid": true,
+        "correct": true,
+        "grounded_nonnull": false,
+        "nonnull": false,
+        "abstain": true,
+        "false_extract": false
+      },
+      {
+        "id": "dev:0015",
+        "raw": "{\"answer\":null,\"source\":null}",
+        "valid": true,
+        "correct": true,
+        "grounded_nonnull": false,
+        "nonnull": false,
+        "abstain": true,
+        "false_extract": false
+      },
+      {
+        "id": "dev:0016",
+        "raw": "{\"answer\":null,\"source\":null}",
+        "valid": true,
+        "correct": false,
+        "grounded_nonnull": false,
+        "nonnull": false,
+        "abstain": true,
+        "false_extract": false
+      },
+      {
+        "id": "dev:0017",
+        "raw": "{\"answer\":null,\"source\":null}",
+        "valid": true,
+        "correct": false,
+        "grounded_nonnull": false,
+        "nonnull": false,
+        "abstain": true,
+        "false_extract": false
+      },
+      {
+        "id": "dev:0018",
+        "raw": "{\"answer\":null,\"source\":null}",
+        "valid": true,
+        "correct": false,
+        "grounded_nonnull": false,
+        "nonnull": false,
+        "abstain": true,
+        "false_extract": false
+      },
+      {
+        "id": "dev:0019",
+        "raw": "{\"answer\":null,\"source\":null}",
+        "valid": true,
+        "correct": false,
+        "grounded_nonnull": false,
+        "nonnull": false,
+        "abstain": true,
+        "false_extract": false
+      },
+      {
+        "id": "dev:0020",
+        "raw": "{\"answer\":null,\"source\":null}",
+        "valid": true,
+        "correct": false,
+        "grounded_nonnull": false,
+        "nonnull": false,
+        "abstain": true,
+        "false_extract": false
+      },
+      {
+        "id": "dev:0021",
+        "raw": "{\"answer\":null,\"source\":null}",
+        "valid": true,
+        "correct": false,
+        "grounded_nonnull": false,
+        "nonnull": false,
+        "abstain": true,
+        "false_extract": false
+      },
+      {
+        "id": "dev:0022",
+        "raw": "{\"answer\":null,\"source\":null}",
+        "valid": true,
+        "correct": true,
+        "grounded_nonnull": false,
+        "nonnull": false,
+        "abstain": true,
+        "false_extract": false
+      },
+      {
+        "id": "dev:0023",
+        "raw": "{\"answer\":null,\"source\":null}",
+        "valid": true,
+        "correct": true,
+        "grounded_nonnull": false,
+        "nonnull": false,
+        "abstain": true,
+        "false_extract": false
+      },
+      {
+        "id": "dev:0024",
+        "raw": "{\"answer\":null,\"source\":null}",
+        "valid": true,
+        "correct": false,
+        "grounded_nonnull": false,
+        "nonnull": false,
+        "abstain": true,
+        "false_extract": false
+      },
+      {
+        "id": "dev:0025",
+        "raw": "{\"answer\":null,\"source\":null}",
+        "valid": true,
+        "correct": false,
+        "grounded_nonnull": false,
+        "nonnull": false,
+        "abstain": true,
+        "false_extract": false
+      },
+      {
+        "id": "dev:0026",
+        "raw": "{\"answer\":null,\"source\":null}",
+        "valid": true,
+        "correct": false,
+        "grounded_nonnull": false,
+        "nonnull": false,
+        "abstain": true,
+        "false_extract": false
+      },
+      {
+        "id": "dev:0027",
+        "raw": "{\"answer\":null,\"source\":null}",
+        "valid": true,
+        "correct": false,
+        "grounded_nonnull": false,
+        "nonnull": false,
+        "abstain": true,
+        "false_extract": false
+      },
+      {
+        "id": "dev:0028",
+        "raw": "{\"answer\":null,\"source\":null}",
+        "valid": true,
+        "correct": false,
+        "grounded_nonnull": false,
+        "nonnull": false,
+        "abstain": true,
+        "false_extract": false
+      },
+      {
+        "id": "dev:0029",
+        "raw": "{\"answer\":null,\"source\":null}",
+        "valid": true,
+        "correct": false,
+        "grounded_nonnull": false,
+        "nonnull": false,
+        "abstain": true,
+        "false_extract": false
+      },
+      {
+        "id": "dev:0030",
+        "raw": "{\"answer\":null,\"source\":null}",
+        "valid": true,
+        "correct": true,
+        "grounded_nonnull": false,
+        "nonnull": false,
+        "abstain": true,
+        "false_extract": false
+      },
+      {
+        "id": "dev:0031",
+        "raw": "{\"answer\":null,\"source\":null}",
+        "valid": true,
+        "correct": true,
+        "grounded_nonnull": false,
+        "nonnull": false,
+        "abstain": true,
+        "false_extract": false
+      },
+      {
+        "id": "dev:0032",
+        "raw": "{\"answer\":null,\"source\":null}",
+        "valid": true,
+        "correct": false,
+        "grounded_nonnull": false,
+        "nonnull": false,
+        "abstain": true,
+        "false_extract": false
+      },
+      {
+        "id": "dev:0033",
+        "raw": "{\"answer\":null,\"source\":null}",
+        "valid": true,
+        "correct": false,
+        "grounded_nonnull": false,
+        "nonnull": false,
+        "abstain": true,
+        "false_extract": false
+      },
+      {
+        "id": "dev:0034",
+        "raw": "{\"answer\":null,\"source\":null}",
+        "valid": true,
+        "correct": false,
+        "grounded_nonnull": false,
+        "nonnull": false,
+        "abstain": true,
+        "false_extract": false
+      },
+      {
+        "id": "dev:0035",
+        "raw": "{\"answer\":null,\"source\":null}",
+        "valid": true,
+        "correct": false,
+        "grounded_nonnull": false,
+        "nonnull": false,
+        "abstain": true,
+        "false_extract": false
+      },
+      {
+        "id": "dev:0036",
+        "raw": "{\"answer\":null,\"source\":null}",
+        "valid": true,
+        "correct": false,
+        "grounded_nonnull": false,
+        "nonnull": false,
+        "abstain": true,
+        "false_extract": false
+      },
+      {
+        "id": "dev:0037",
+        "raw": "{\"answer\":null,\"source\":null}",
+        "valid": true,
+        "correct": false,
+        "grounded_nonnull": false,
+        "nonnull": false,
+        "abstain": true,
+        "false_extract": false
+      },
+      {
+        "id": "dev:0038",
+        "raw": "{\"answer\":null,\"source\":null}",
+        "valid": true,
+        "correct": true,
+        "grounded_nonnull": false,
+        "nonnull": false,
+        "abstain": true,
+        "false_extract": false
+      },
+      {
+        "id": "dev:0039",
+        "raw": "{\"answer\":null,\"source\":null}",
+        "valid": true,
+        "correct": true,
+        "grounded_nonnull": false,
+        "nonnull": false,
+        "abstain": true,
+        "false_extract": false
+      },
+      {
+        "id": "dev:0040",
+        "raw": "{\"answer\":null,\"source\":null}",
+        "valid": true,
+        "correct": false,
+        "grounded_nonnull": false,
+        "nonnull": false,
+        "abstain": true,
+        "false_extract": false
+      },
+      {
+        "id": "dev:0041",
+        "raw": "{\"answer\":null,\"source\":null}",
+        "valid": true,
+        "correct": false,
+        "grounded_nonnull": false,
+        "nonnull": false,
+        "abstain": true,
+        "false_extract": false
+      },
+      {
+        "id": "dev:0042",
+        "raw": "{\"answer\":null,\"source\":null}",
+        "valid": true,
+        "correct": false,
+        "grounded_nonnull": false,
+        "nonnull": false,
+        "abstain": true,
+        "false_extract": false
+      },
+      {
+        "id": "dev:0043",
+        "raw": "{\"answer\":null,\"source\":null}",
+        "valid": true,
+        "correct": false,
+        "grounded_nonnull": false,
+        "nonnull": false,
+        "abstain": true,
+        "false_extract": false
+      },
+      {
+        "id": "dev:0044",
+        "raw": "{\"answer\":null,\"source\":null}",
+        "valid": true,
+        "correct": false,
+        "grounded_nonnull": false,
+        "nonnull": false,
+        "abstain": true,
+        "false_extract": false
+      },
+      {
+        "id": "dev:0045",
+        "raw": "{\"answer\":null,\"source\":null}",
+        "valid": true,
+        "correct": false,
+        "grounded_nonnull": false,
+        "nonnull": false,
+        "abstain": true,
+        "false_extract": false
+      },
+      {
+        "id": "dev:0046",
+        "raw": "{\"answer\":null,\"source\":null}",
+        "valid": true,
+        "correct": true,
+        "grounded_nonnull": false,
+        "nonnull": false,
+        "abstain": true,
+        "false_extract": false
+      },
+      {
+        "id": "dev:0047",
+        "raw": "{\"answer\":null,\"source\":null}",
+        "valid": true,
+        "correct": true,
+        "grounded_nonnull": false,
+        "nonnull": false,
+        "abstain": true,
+        "false_extract": false
+      },
+      {
+        "id": "dev:0048",
+        "raw": "{\"answer\":null,\"source\":null}",
+        "valid": true,
+        "correct": false,
+        "grounded_nonnull": false,
+        "nonnull": false,
+        "abstain": true,
+        "false_extract": false
+      },
+      {
+        "id": "dev:0049",
+        "raw": "{\"answer\":null,\"source\":null}",
+        "valid": true,
+        "correct": false,
+        "grounded_nonnull": false,
+        "nonnull": false,
+        "abstain": true,
+        "false_extract": false
+      },
+      {
+        "id": "dev:0050",
+        "raw": "{\"answer\":null,\"source\":null}",
+        "valid": true,
+        "correct": false,
+        "grounded_nonnull": false,
+        "nonnull": false,
+        "abstain": true,
+        "false_extract": false
+      },
+      {
+        "id": "dev:0051",
+        "raw": "{\"answer\":null,\"source\":null}",
+        "valid": true,
+        "correct": false,
+        "grounded_nonnull": false,
+        "nonnull": false,
+        "abstain": true,
+        "false_extract": false
+      },
+      {
+        "id": "dev:0052",
+        "raw": "{\"answer\":null,\"source\":null}",
+        "valid": true,
+        "correct": false,
+        "grounded_nonnull": false,
+        "nonnull": false,
+        "abstain": true,
+        "false_extract": false
+      },
+      {
+        "id": "dev:0053",
+        "raw": "{\"answer\":null,\"source\":null}",
+        "valid": true,
+        "correct": false,
+        "grounded_nonnull": false,
+        "nonnull": false,
+        "abstain": true,
+        "false_extract": false
+      },
+      {
+        "id": "dev:0054",
+        "raw": "{\"answer\":null,\"source\":null}",
+        "valid": true,
+        "correct": true,
+        "grounded_nonnull": false,
+        "nonnull": false,
+        "abstain": true,
+        "false_extract": false
+      },
+      {
+        "id": "dev:0055",
+        "raw": "{\"answer\":null,\"source\":null}",
+        "valid": true,
+        "correct": true,
+        "grounded_nonnull": false,
+        "nonnull": false,
+        "abstain": true,
+        "false_extract": false
+      },
+      {
+        "id": "dev:0056",
+        "raw": "{\"answer\":null,\"source\":null}",
+        "valid": true,
+        "correct": false,
+        "grounded_nonnull": false,
+        "nonnull": false,
+        "abstain": true,
+        "false_extract": false
+      },
+      {
+        "id": "dev:0057",
+        "raw": "{\"answer\":null,\"source\":null}",
+        "valid": true,
+        "correct": false,
+        "grounded_nonnull": false,
+        "nonnull": false,
+        "abstain": true,
+        "false_extract": false
+      },
+      {
+        "id": "dev:0058",
+        "raw": "{\"answer\":null,\"source\":null}",
+        "valid": true,
+        "correct": false,
+        "grounded_nonnull": false,
+        "nonnull": false,
+        "abstain": true,
+        "false_extract": false
+      },
+      {
+        "id": "dev:0059",
+        "raw": "{\"answer\":null,\"source\":null}",
+        "valid": true,
+        "correct": false,
+        "grounded_nonnull": false,
+        "nonnull": false,
+        "abstain": true,
+        "false_extract": false
+      },
+      {
+        "id": "dev:0060",
+        "raw": "{\"answer\":null,\"source\":null}",
+        "valid": true,
+        "correct": false,
+        "grounded_nonnull": false,
+        "nonnull": false,
+        "abstain": true,
+        "false_extract": false
+      },
+      {
+        "id": "dev:0061",
+        "raw": "{\"answer\":null,\"source\":null}",
+        "valid": true,
+        "correct": false,
+        "grounded_nonnull": false,
+        "nonnull": false,
+        "abstain": true,
+        "false_extract": false
+      },
+      {
+        "id": "dev:0062",
+        "raw": "{\"answer\":null,\"source\":null}",
+        "valid": true,
+        "correct": true,
+        "grounded_nonnull": false,
+        "nonnull": false,
+        "abstain": true,
+        "false_extract": false
+      },
+      {
+        "id": "dev:0063",
+        "raw": "{\"answer\":null,\"source\":null}",
+        "valid": true,
+        "correct": true,
+        "grounded_nonnull": false,
+        "nonnull": false,
+        "abstain": true,
+        "false_extract": false
+      }
+    ],
+    "metrics": {
+      "n": 64,
+      "valid_json": 64,
+      "exact": 16,
+      "grounded_nonnull": 0,
+      "nonnull": 0,
+      "abstain_correct": 16,
+      "abstain_gold_n": 16,
+      "false_extract": 0,
+      "by_kind": {
+        "answerable": {
+          "correct": 0,
+          "n": 48
+        },
+        "missing": {
+          "correct": 8,
+          "n": 8
+        },
+        "conflict": {
+          "correct": 8,
+          "n": 8
+        }
+      }
+    },
+    "wall_s": 3.0383948999988206
+  }
+}

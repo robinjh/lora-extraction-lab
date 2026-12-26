@@ -1,0 +1,1088 @@
+{
+  "rows": [
+    {
+      "id": "v2:test:0000",
+      "raw": "V163782",
+      "valid": false,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0001",
+      "raw": "V146131",
+      "valid": false,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0002",
+      "raw": "미르-144131의 대여 일수는 V160036입니다.",
+      "valid": false,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0003",
+      "raw": "V190643",
+      "valid": false,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0004",
+      "raw": "{\"answer\": \"V163962\", \"source\": null}",
+      "valid": false,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0005",
+      "raw": "[\"미르-150927의 보관 장소 값은 V189994입니다.\", \"미르-150927의 보관 장소 값은 V140675입니다.\"]",
+      "valid": false,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0006",
+      "raw": "{\"answer\": \"V123167\", \"source\": \"D32290\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": true
+    },
+    {
+      "id": "v2:test:0007",
+      "raw": "V175673",
+      "valid": false,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0008",
+      "raw": "{\"answer\": \"D57599\", \"source\": null}",
+      "valid": false,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0009",
+      "raw": "{\"answer\": \"V186879\", \"source\": \"D35624\"}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0010",
+      "raw": "{\"answer\": \"V154311\", \"source\": \"D88954\"}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0011",
+      "raw": "{\"answer\": \"D50534\", \"source\": \"D\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0012",
+      "raw": "{\"answer\": \"V159450\", \"source\": \"D79882\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0013",
+      "raw": "{\"answer\": \"D63729\", \"source\": \"D82728\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0014",
+      "raw": "{\"answer\": \"D81017\", \"source\": \"D75305\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": true
+    },
+    {
+      "id": "v2:test:0015",
+      "raw": "{\"answer\": \"D98157\", \"source\": \"D\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": true
+    },
+    {
+      "id": "v2:test:0016",
+      "raw": "{\"answer\": \"V140255\", \"source\": \"D45513\"}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0017",
+      "raw": "{\"answer\": \"V169509\", \"source\": \"D86726\"}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0018",
+      "raw": "{\"answer\": \"V186534\", \"source\": \"D72435\"}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0019",
+      "raw": "{\"answer\": \"V186066\", \"source\": \"D48073\"}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0020",
+      "raw": "{\"answer\": \"V188358\", \"source\": \"D93080\"}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0021",
+      "raw": "{\"answer\": \"V184902\", \"source\": \"D85222\"}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0022",
+      "raw": "{\"answer\": \"V195184\", \"source\": \"D51552\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": true
+    },
+    {
+      "id": "v2:test:0023",
+      "raw": "{\"answer\": \"V144711\", \"source\": \"D40490\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": true
+    },
+    {
+      "id": "v2:test:0024",
+      "raw": "{\"answer\": \"D29212\", \"source\": \"D62845\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0025",
+      "raw": "{\"answer\": \"D79434\", \"source\": \"D59477\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0026",
+      "raw": "{\"answer\": \"D50309\", \"source\": \"D59119\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0027",
+      "raw": "{\"answer\": \"D20280\", \"source\": \"D70103\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0028",
+      "raw": "{\"answer\": \"미르-192334\", \"source\": null}",
+      "valid": false,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0029",
+      "raw": "{\"answer\": \"D73236\", \"source\": null}",
+      "valid": false,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0030",
+      "raw": "{\"answer\": \"D67934\", \"source\": \"D47361\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": true
+    },
+    {
+      "id": "v2:test:0031",
+      "raw": "{\"answer\": \"D94050\", \"source\": \"D76247\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": true
+    },
+    {
+      "id": "v2:test:0032",
+      "raw": "{\"answer\": \"V118546\", \"source\": \"D79970\"}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0033",
+      "raw": "[미르-155164]",
+      "valid": false,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0034",
+      "raw": "[미르-195489]",
+      "valid": false,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0035",
+      "raw": "[미르-111238]",
+      "valid": false,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0036",
+      "raw": "{\"answer\": \"V153529\", \"source\": \"D94744\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0037",
+      "raw": "{\"answer\": \"V120041\", \"source\": \"미르-131880\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0038",
+      "raw": "{\"answer\": \"V144316\", \"source\": \"미르-121732\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": true
+    },
+    {
+      "id": "v2:test:0039",
+      "raw": "{\"answer\": \"V185169\", \"source\": \"D56170\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": true
+    },
+    {
+      "id": "v2:test:0040",
+      "raw": "{\"answer\": \"D27104\", \"source\": null}",
+      "valid": false,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0041",
+      "raw": "{\"answer\": \"미르-123534\", \"source\": \"D50835\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0042",
+      "raw": "{\"answer\": \"D53019\", \"source\": \"D50127\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0043",
+      "raw": "{\"answer\": \"D49921\", \"source\": \"D35916\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0044",
+      "raw": "{\"answer\": \"미르-160648\", \"source\": \"D50884\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0045",
+      "raw": "{\"answer\": \"D54766\", \"source\": \"D54766\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0046",
+      "raw": "{\"answer\": \"미르-161586\", \"source\": \"D64537\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": true
+    },
+    {
+      "id": "v2:test:0047",
+      "raw": "{\"answer\": \"D70469\", \"source\": \"D\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": true
+    },
+    {
+      "id": "v2:test:0048",
+      "raw": "{\"answer\": \"미르-196065\", \"source\": \"D65508\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0049",
+      "raw": "{\"answer\": \"미르-113869\", \"source\": \"D41367\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0050",
+      "raw": "{\"answer\": \"미르-161261\", \"source\": \"D38626\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0051",
+      "raw": "{\"answer\": \"V163591\", \"source\": \"D39922\"}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0052",
+      "raw": "{\"answer\": \"미르-117190\", \"source\": \"D80941\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0053",
+      "raw": "{\"answer\": \"미르-101215\", \"source\": \"D81691\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0054",
+      "raw": "{\"answer\": \"미르-182318\", \"source\": \"D25386\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": true
+    },
+    {
+      "id": "v2:test:0055",
+      "raw": "{\"answer\": \"V147312\", \"source\": \"D94771\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": true
+    },
+    {
+      "id": "v2:test:0056",
+      "raw": "{\"answer\": \"미르-181042\", \"source\": \"D32802\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0057",
+      "raw": "{\"answer\": \"D57260\", \"source\": \"D54011\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0058",
+      "raw": "{\"answer\": \"V181349\", \"source\": \"D88728\"}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0059",
+      "raw": "{\"answer\": \"D45368\", \"source\": \"D96227\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0060",
+      "raw": "{\"answer\": \"V113198\", \"source\": \"D64076\"}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0061",
+      "raw": "{\"answer\": \"D42934\", \"source\": \"D37330\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0062",
+      "raw": "{\"answer\": \"미르-114283\", \"source\": \"D69107\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": true
+    },
+    {
+      "id": "v2:test:0063",
+      "raw": "{\"answer\": \"D35987\", \"source\": null}",
+      "valid": false,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0064",
+      "raw": "{\"answer\": \"V104981\", \"source\": \"D98720\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0065",
+      "raw": "{\"answer\": \"V184441\", \"source\": \"D78031\"}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0066",
+      "raw": "{\"answer\": \"V120758\", \"source\": \"D72931\"}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0067",
+      "raw": "{\"answer\": \"V199687\", \"source\": \"D69765\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0068",
+      "raw": "{\"answer\": \"V184624\", \"source\": \"D85977\"}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0069",
+      "raw": "{\"answer\": \"V193189\", \"source\": \"D28795\"}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0070",
+      "raw": "{\"answer\": \"V176659\", \"source\": \"D47695\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": true
+    },
+    {
+      "id": "v2:test:0071",
+      "raw": "{\"answer\": \"V149583\", \"source\": \"D21199\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": true
+    },
+    {
+      "id": "v2:test:0072",
+      "raw": "{\"answer\": \"미르-139528\", \"source\": null}",
+      "valid": false,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0073",
+      "raw": "{\"answer\": \"D27112\", \"source\": \"D37410\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0074",
+      "raw": "{\"answer\": \"미르-161357\", \"source\": \"D68536\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0075",
+      "raw": "{\"answer\": \"D56358\", \"source\": \"D67994\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0076",
+      "raw": "{\"answer\": \"미르-184667\", \"source\": \"D61760\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0077",
+      "raw": "{\"answer\": \"D55074\", \"source\": \"D22578\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0078",
+      "raw": "{\"answer\": \"미르-192615\", \"source\": \"D65486\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": true
+    },
+    {
+      "id": "v2:test:0079",
+      "raw": "{\"answer\": \"D24256\", \"source\": null}",
+      "valid": false,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0080",
+      "raw": "V198533",
+      "valid": false,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0081",
+      "raw": "{\"answer\": \"V170468\", \"source\": \"D21840\"}",
+      "valid": true,
+      "correct": true,
+      "grounded_nonnull": true,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0082",
+      "raw": "{\"answer\": \"미르-158011의 대여 일수 값은 V179939입니다.\", \"source\": null}",
+      "valid": false,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0083",
+      "raw": "V181558",
+      "valid": false,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0084",
+      "raw": "{\"answer\": \"V127860\", \"source\": null}",
+      "valid": false,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0085",
+      "raw": "[{\"answer\": \"V135912\", \"source\": \"D69396\"}]",
+      "valid": false,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0086",
+      "raw": "{\"answer\": \"V156837\", \"source\": \"D86810\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": true
+    },
+    {
+      "id": "v2:test:0087",
+      "raw": "V179951",
+      "valid": false,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0088",
+      "raw": "{\"answer\": \"미르-193845\", \"source\": null}",
+      "valid": false,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0089",
+      "raw": "{\"answer\": \"D88701\", \"source\": \"D54298\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0090",
+      "raw": "{\"answer\": \"V127819\", \"source\": \"D89001\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0091",
+      "raw": "{\"answer\": \"D81370\", \"source\": null}",
+      "valid": false,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0092",
+      "raw": "{\"answer\": \"V167252\", \"source\": \"D86571\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0093",
+      "raw": "{\"answer\": \"V156564\", \"source\": \"D74599\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": false
+    },
+    {
+      "id": "v2:test:0094",
+      "raw": "{\"answer\": \"D73969\", \"source\": \"D40780\"}",
+      "valid": true,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": true,
+      "abstain": false,
+      "false_extract": true
+    },
+    {
+      "id": "v2:test:0095",
+      "raw": "{\"answer\": \"D22416\", \"source\": null}",
+      "valid": false,
+      "correct": false,
+      "grounded_nonnull": false,
+      "nonnull": false,
+      "abstain": false,
+      "false_extract": false
+    }
+  ],
+  "retention": [
+    {
+      "id": "v2:retention:0",
+      "raw": "27 + 13 = 40",
+      "correct": false
+    },
+    {
+      "id": "v2:retention:1",
+      "raw": "31 + 16 = 47",
+      "correct": false
+    },
+    {
+      "id": "v2:retention:2",
+      "raw": "35 + 19 = 54",
+      "correct": false
+    },
+    {
+      "id": "v2:retention:3",
+      "raw": "39 + 22 = 61",
+      "correct": false
+    },
+    {
+      "id": "v2:retention:4",
+      "raw": "43 + 25 = 68",
+      "correct": false
+    },
+    {
+      "id": "v2:retention:5",
+      "raw": "47 + 28 = 75",
+      "correct": false
+    },
+    {
+      "id": "v2:retention:6",
+      "raw": "51 + 31 = 82",
+      "correct": false
+    },
+    {
+      "id": "v2:retention:7",
+      "raw": "55 + 34 = 89",
+      "correct": false
+    },
+    {
+      "id": "v2:retention:8",
+      "raw": "59 + 37 = 96",
+      "correct": false
+    },
+    {
+      "id": "v2:retention:9",
+      "raw": "63 + 40 = 103",
+      "correct": false
+    },
+    {
+      "id": "v2:retention:10",
+      "raw": "67 + 43 = 110",
+      "correct": false
+    },
+    {
+      "id": "v2:retention:11",
+      "raw": "71 + 46 = 117",
+      "correct": false
+    },
+    {
+      "id": "v2:retention:12",
+      "raw": "75 + 49 = 124",
+      "correct": false
+    },
+    {
+      "id": "v2:retention:13",
+      "raw": "79 + 52 = 131",
+      "correct": false
+    },
+    {
+      "id": "v2:retention:14",
+      "raw": "83 + 55 = 138",
+      "correct": false
+    },
+    {
+      "id": "v2:retention:15",
+      "raw": "87 + 58 = 145",
+      "correct": false
+    },
+    {
+      "id": "v2:retention:16",
+      "raw": "91 + 61 = 152",
+      "correct": false
+    },
+    {
+      "id": "v2:retention:17",
+      "raw": "95 + 64 = 159",
+      "correct": false
+    },
+    {
+      "id": "v2:retention:18",
+      "raw": "99 + 67 = 166",
+      "correct": false
+    },
+    {
+      "id": "v2:retention:19",
+      "raw": "173",
+      "correct": true
+    },
+    {
+      "id": "v2:retention:20",
+      "raw": "107 + 73 = 180",
+      "correct": false
+    },
+    {
+      "id": "v2:retention:21",
+      "raw": "187",
+      "correct": true
+    },
+    {
+      "id": "v2:retention:22",
+      "raw": "115 + 79 = 194",
+      "correct": false
+    },
+    {
+      "id": "v2:retention:23",
+      "raw": "119 + 82 = 201",
+      "correct": false
+    }
+  ],
+  "wall_s": 12.600959600000351,
+  "retention_wall_s": 1.5820364999999583
+}
